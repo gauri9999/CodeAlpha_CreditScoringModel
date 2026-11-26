@@ -95,8 +95,8 @@ pip install -r requirements.txt
 
 3. Run the Streamlit application:
 
-```bash
-streamlit run app.py
+
+https://codealphacreditscoringmodel-9nazn8hrednnax95zwlqmd.streamlit.app/
 ```
 
 4. Open the local URL provided by Streamlit.
